@@ -1,15 +1,15 @@
 # User Stories
-* Yo como usuario quiero hacer drag & drop para poder crear circuitos 
-* Yo como usuario quiero tener a la mano compuertas básicas preconstruidas 
-* Yo como usuario quiero crear mis propias compuertas para poder crear circuitos a mi manera 
-* Yo como usuario quiero conectar compuertas entre sí 
-* Yo como usuario quiero ver el resultado del circuito 
-* Yo como usuario quiero identificar las conexiones realizadas en el circuito
-* Yo como usuario quiero tener total libertad al poner los elementos en el programa
+1. Yo como usuario quiero hacer drag & drop para poder crear circuitos 
+2. Yo como usuario quiero tener a la mano compuertas básicas preconstruidas 
+3. Yo como usuario quiero crear mis propias compuertas para poder crear circuitos a mi manera 
+4. Yo como usuario quiero conectar compuertas entre sí 
+5. Yo como usuario quiero ver el resultado del circuito 
+6. Yo como usuario quiero tener total libertad al poner los elementos en el programa
 # Features
-* Creación de nuevas compuertas lógicas 
-* Creación de circuitos con compuertas lógicas precreadas y nuevas
-* Simulación del circuito 
-* Creación de la table de verdad del circuito creado
-* Movilidad de los componentes del circuito 
-* Capacidad de conectar diferentes compuertas
+* Movilidad de los componentes del circuito (User Story  1, 6) 
+* Creación de nuevas compuertas lógicas (User Story 3) 
+* Disponibilidad de compuertas lógicas preconstruidas (User Story: 2)   
+* Creación de circuitos con compuertas lógicas precreadas y nuevas (User Story: 4,2)
+* Simulación del circuito (User Story: 5) 
+* Creación de la table de verdad del circuito creado (User Story: 5)
+* Capacidad de conectar diferentes compuertas (User Story 3,4)
