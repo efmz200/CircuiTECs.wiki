@@ -11,5 +11,5 @@
 * Disponibilidad de compuertas lógicas preconstruidas (User Story: 2)   
 * Creación de circuitos con compuertas lógicas precreadas y nuevas (User Story: 4,2)
 * Simulación del circuito (User Story: 5) 
-* Creación de la table de verdad del circuito creado (User Story: 5)
+* Creación de la tabla de verdad del circuito creado (User Story: 5)
 * Capacidad de conectar diferentes compuertas (User Story 3,4)
