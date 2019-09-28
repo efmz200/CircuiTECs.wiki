@@ -1,0 +1,2 @@
+Se necesita crear una aplicación de escritorio en la cual el usuario puede desarrollar un circuito mediante el uso de compuertas lógicas creadas por el sistema o por las compuertas que cree el usuario. Esta aplicación deberá de simular el circuito, crear una tabla de verdad y mostrar el resultado o resultados finales que tendrá el circuito. 
+Las compuertas creadas por el usuario tendrá la opción de ser editadas.
